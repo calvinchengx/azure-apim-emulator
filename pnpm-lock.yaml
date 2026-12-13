@@ -25,8 +25,8 @@ importers:
   e2e/credential:
     dependencies:
       oidc-provider:
-        specifier: 9.16.0
-        version: 9.16.0
+        specifier: 9.16.1
+        version: 9.16.1
 
   e2e/graphql:
     dependencies:
@@ -79,17 +79,17 @@ importers:
         specifier: 10.0.0
         version: 10.0.0
       openai:
-        specifier: 7.68.0
-        version: 7.68.0(undici@8.14.0)(ws@8.23.1)(zod@4.6.7)
+        specifier: 7.72.0
+        version: 7.72.0(undici@8.14.0)(ws@8.23.2)(zod@4.6.7)
 
   e2e/openid:
     dependencies:
       jose:
-        specifier: 6.2.19
-        version: 6.2.19
+        specifier: 6.3.1
+        version: 6.3.1
       oidc-provider:
-        specifier: 9.16.0
-        version: 9.16.0
+        specifier: 9.16.1
+        version: 9.16.1
 
   e2e/soap:
     dependencies:
@@ -100,8 +100,8 @@ importers:
   e2e/websocket:
     dependencies:
       ws:
-        specifier: 8.23.1
-        version: 8.23.1
+        specifier: 8.23.2
+        version: 8.23.2
 
   website:
     dependencies:
@@ -1264,8 +1264,8 @@ packages:
     resolution: {integrity: sha512-/5NV/vDALVFDXgLmfsy9TRCBlKwO2LNBFzpzvb9iIj+jR+eSc6DLYYvVOdivT/jm7MtU6TebYuRmzEOI7w40UA==}
     engines: {node: '>=10.0.0'}
 
-  accepts@1.3.8:
-    resolution: {integrity: sha512-PYAthTa2m2VKxuvSD3DPC/Gy+U+sOA1LAuT8mkmRuvw+NACSaeXEQ+NHcVF7rONl6qcaxV3Uuemwawk+7+SJLw==}
+  accepts@1.3.9:
+    resolution: {integrity: sha512-rE953YTErUDjIGLSJLf0OXT8AsdAFY8mI6ghNtJxWLNz5LqNYWCIJ8QfIZlDQI+QtmVUOGB59UrxMVdZ1Kni9Q==}
     engines: {node: '>= 0.6'}
 
   accepts@2.0.0:
@@ -2250,11 +2250,11 @@ packages:
   jose@6.2.12:
     resolution: {integrity: sha512-9NiFmJEex0sy2Dk58j2UGBSHgUs2ypF9eZSu4L6vjOX3Dp96Sw1F3uL+H+D1sx02jZZdzUT0HgvCy59CuvXcWw==}
 
-  jose@6.2.18:
-    resolution: {integrity: sha512-doV4thUwgkrycJH4yLeqwTGIIZphHl+pk7CPReuMIhYhncmgzdko85MaCG4YQFTxqMFr1/oEH32tZuKKovcDEg==}
-
   jose@6.2.19:
     resolution: {integrity: sha512-NnThKzdK4dJTUQOBoMB0bF3Xmw4EtbFTo4xzeLaoBwcuOdBVDQcKB3/86DUTWjVMXkZOdaqZVo2OU6DllhS+9Q==}
+
+  jose@6.3.1:
+    resolution: {integrity: sha512-mk93iX+xGxYGLrE4ClUZQ7ejfBIr6BO8ZZJ0/sFHlMAA1lJJRkVTN1eOOf+OWHvX6d0yEAixxyPOE7P6oZhOEg==}
 
   js-md4@0.3.2:
     resolution: {integrity: sha512-/GDnfQYsltsjRswQhN9fhv3EMw2sCpUdrdxyWDOUK7eyD++r3gRhzgiQgc/x4MAv2i1iuQ4lxO5mvqM3vj4bwA==}
@@ -2663,8 +2663,8 @@ packages:
     cpu: [x64, arm64]
     os: [win32]
 
-  negotiator@0.6.3:
-    resolution: {integrity: sha512-+EUsqGPLsM+j/zdChZjsnX51g4XrHFOIXwfnCVPGlQk/k5giakcKsuxCObBRu6DSm9opw/O6slWbJdghQM4bBg==}
+  negotiator@0.6.5:
+    resolution: {integrity: sha512-vW9jHoEh5h9LhFq1ty5UHkTKj41A4KXFxNhGt9NjLgftg+90zM0JztED16gRa9p+b/8R36ACwBTomlsQVgXnFQ==}
     engines: {node: '>= 0.6'}
 
   negotiator@1.1.0:
@@ -2706,8 +2706,8 @@ packages:
   ofetch@1.5.1:
     resolution: {integrity: sha512-2W4oUZlVaqAPAil6FUg/difl6YhqhUR7x2eZY4bQCko22UXg3hptq9KLQdqFClV+Wu85UX7hNtdGTngi/1BxcA==}
 
-  oidc-provider@9.16.0:
-    resolution: {integrity: sha512-sOQVamZ1ueAPcBmgzWPcF5vyWuCzqxK5OnAg/PxUZZJy6B6lk3J26ks0+9LcwDLA0K9n6iaYGVMO7hKGEEtoDQ==}
+  oidc-provider@9.16.1:
+    resolution: {integrity: sha512-J8b7JY9OSYoAfruEwazIYeo1Tou5AuFh49c+JYH4Oxcw/UpLhJThirUQAp7slqNFKWSuMDZhao0ogS8qi5B0Bw==}
 
   on-finished@2.4.2:
     resolution: {integrity: sha512-ATWUv387i+nLD49EiDoOft5scf32Vsdz3ktrQJG9bi7jRFmaXTssvyvj1EmeKVVgvesbqUtvQQvaS2TpTukAZQ==}
@@ -2726,8 +2726,8 @@ packages:
     resolution: {integrity: sha512-++Zlftm0kVLPmzC06t6epuWmcRMDbI4z5P3NNX979WA/k23+NtSOynEGzsVfZwguKw2mi5umVgnBlJQMwRz4Pg==}
     engines: {node: '>=20'}
 
-  openai@7.68.0:
-    resolution: {integrity: sha512-39mz1phfi3O0VplxCnHXHnW7BE+yhcveF7RsLEn9s5zEXdhoknrxd56xErTNVj7NbBsuzPIM1YYCUY6zj+a8OQ==}
+  openai@7.72.0:
+    resolution: {integrity: sha512-/izgOUJSZyWCQSiQ5rQRVDC2MUUm7cb7+nONaInzetMQ6/XObIXceVcbNUNFqsdCY4rMYqfkpffrfgo8sZv1jg==}
     engines: {node: '>=22.0.0'}
     peerDependencies:
       '@aws-sdk/credential-provider-node': '>=3.972.0 <4'
@@ -3368,8 +3368,8 @@ packages:
   wrappy@1.0.2:
     resolution: {integrity: sha512-l4Sp/DRseor9wL6EvV2+TuQn63dMkPjZ/sp9XkghTEbV9KlPS1xUsZ3u7/IQO4wxtcFB4bgpQPRcR3QCvezPcQ==}
 
-  ws@8.23.1:
-    resolution: {integrity: sha512-1rzWDSN0NOi3tpwgHsQExjWRoKUGtjCkJ2gZRaaRtzhYLboMytOI9pj9PU7yCgY37auqdd4OyLofZDbkeuZmPA==}
+  ws@8.23.2:
+    resolution: {integrity: sha512-k8Zc7HsqpROHbKpQHKLrwhmxCjtQjinQaM0+9KTmMvwl+kKvLKS3DZWvJYcBVcc1bRX0lo9T0zgVwmmclQ9V7g==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -4583,10 +4583,10 @@ snapshots:
 
   '@xmldom/xmldom@0.8.15': {}
 
-  accepts@1.3.8:
+  accepts@1.3.9:
     dependencies:
       mime-types: 2.1.35
-      negotiator: 0.6.3
+      negotiator: 0.6.5
 
   accepts@2.0.0:
     dependencies:
@@ -5811,9 +5811,9 @@ snapshots:
 
   jose@6.2.12: {}
 
-  jose@6.2.18: {}
-
   jose@6.2.19: {}
+
+  jose@6.3.1: {}
 
   js-md4@0.3.2: {}
 
@@ -5863,7 +5863,7 @@ snapshots:
 
   koa@3.3.0:
     dependencies:
-      accepts: 1.3.8
+      accepts: 1.3.9
       content-disposition: 1.0.1
       content-type: 1.0.5
       cookies: 0.9.2
@@ -6502,7 +6502,7 @@ snapshots:
   napi-windows-process-start-time@0.1.0:
     optional: true
 
-  negotiator@0.6.3: {}
+  negotiator@0.6.5: {}
 
   negotiator@1.1.0:
     dependencies:
@@ -6536,10 +6536,10 @@ snapshots:
       node-fetch-native: 1.6.7
       ufo: 1.6.4
 
-  oidc-provider@9.16.0:
+  oidc-provider@9.16.1:
     dependencies:
       debug: 4.4.3
-      jose: 6.2.18
+      jose: 6.2.19
       koa: 3.3.0
     transitivePeerDependencies:
       - supports-color
@@ -6569,10 +6569,10 @@ snapshots:
       powershell-utils: 0.2.1
       wsl-utils: 1.0.1
 
-  openai@7.68.0(undici@8.14.0)(ws@8.23.1)(zod@4.6.7):
+  openai@7.72.0(undici@8.14.0)(ws@8.23.2)(zod@4.6.7):
     optionalDependencies:
       undici: 8.14.0
-      ws: 8.23.1
+      ws: 8.23.2
       zod: 4.6.7
 
   p-limit@7.3.3:
@@ -7296,7 +7296,7 @@ snapshots:
 
   wrappy@1.0.2: {}
 
-  ws@8.23.1: {}
+  ws@8.23.2: {}
 
   wsl-utils@1.0.1:
     dependencies:
